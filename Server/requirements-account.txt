@@ -1,0 +1,2 @@
+# Optional. Needed only on gateways configured for OpenID Connect sign-in.
+PyJWT[crypto]>=2.10.1,<3
