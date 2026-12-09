@@ -1,0 +1,56 @@
+{
+  "result": "Passed",
+  "passedTests": 9,
+  "failedTests": 0,
+  "skippedTests": 0,
+  "startTime": 1796322052.748,
+  "finishTime": 1796322105.543,
+  "totalTestCount": 9,
+  "cases": [
+    {
+      "name": "testDelayedStereoAndMonoInputsShareOneTimeline()",
+      "result": "Passed",
+      "duration": "0.17s"
+    },
+    {
+      "name": "testSyntheticPauseAndResumeFinalizeDistinctReadableSegments()",
+      "result": "Passed",
+      "duration": "0.009s"
+    },
+    {
+      "name": "testAttachmentsRenderAllPagesOrRejectTheImport()",
+      "result": "Passed",
+      "duration": "0.12s"
+    },
+    {
+      "name": "testCitationIsVerifiedAgainstCurrentSourceAndTurn()",
+      "result": "Passed",
+      "duration": "0.00072s"
+    },
+    {
+      "name": "testBadInputDoesNotCreateAnEmptyOrPartiallyTimedMeeting()",
+      "result": "Passed",
+      "duration": "0.00089s"
+    },
+    {
+      "name": "testPlainTextPreservesUnattributedTextAndSubsequentColons()",
+      "result": "Passed",
+      "duration": "0.0016s"
+    },
+    {
+      "name": "testReadUTF16WithByteOrderMark()",
+      "result": "Passed",
+      "duration": "0.0013s"
+    },
+    {
+      "name": "testSRTWithMultilineCuesCRLFAndSpeakerLabels()",
+      "result": "Passed",
+      "duration": "0.0008s"
+    },
+    {
+      "name": "testWebVTTKeepsVoiceAndTimesWithoutCueMetadata()",
+      "result": "Passed",
+      "duration": "0.00079s"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": "Passed",
+  "passedTests": 6,
+  "failedTests": 0,
+  "skippedTests": 0,
+  "startTime": 1796322641.964,
+  "finishTime": 1796322742.816,
+  "totalTestCount": 6,
+  "cases": [
+    {
+      "name": "testCorruptionPreservesOriginalAndRecoversReadableBackup()",
+      "result": "Passed",
+      "duration": "0.017s"
+    },
+    {
+      "name": "testLegacyMeetingsDecodeBeforeSyncRevisionWasIntroduced()",
+      "result": "Passed",
+      "duration": "0.0016s"
+    },
+    {
+      "name": "testSwitchingAccountsRestoresSeparateNotebooksAndProfiles()",
+      "result": "Passed",
+      "duration": "0.028s"
+    },
+    {
+      "name": "testSyncConflictsAndExportOmitLocalRecordingReferences()",
+      "result": "Passed",
+      "duration": "0.012s"
+    },
+    {
+      "name": "testTrashExpiryStripsContentAndLeavesSyncDeletionMarker()",
+      "result": "Passed",
+      "duration": "0.0093s"
+    },
+    {
+      "name": "testDeviceAndPrivacyRoutes()",
+      "result": "Passed",
+      "duration": "1m 3s"
+    }
+  ]
+}

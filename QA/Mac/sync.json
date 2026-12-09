@@ -1,0 +1,71 @@
+{
+  "fixture": true,
+  "phases": [
+    {
+      "test": "OpenNotesMacTests/MacSyncTests/testSeedAndOfferPairing",
+      "result": "Passed",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "start": 1796322118.428,
+      "finish": 1796322120.51,
+      "device": {
+        "platform": "macOS",
+        "osVersion": "26.6.1",
+        "architecture": "arm64",
+        "modelName": "MacBook Pro"
+      }
+    },
+    {
+      "test": "OpenNotesUITests/MacPairingUITests/testRedeemEditAndTrash",
+      "result": "Passed",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "start": 1796322121.676,
+      "finish": 1796322268.424,
+      "device": {
+        "platform": "iOS Simulator",
+        "osVersion": "26.5",
+        "architecture": "arm64",
+        "modelName": "iPhone 17"
+      }
+    },
+    {
+      "test": "OpenNotesMacTests/MacSyncTests/testReceiveEditsResolveConflictAndRestore",
+      "result": "Passed",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "start": 1796322271.521,
+      "finish": 1796322274.074,
+      "device": {
+        "platform": "macOS",
+        "osVersion": "26.6.1",
+        "architecture": "arm64",
+        "modelName": "MacBook Pro"
+      }
+    },
+    {
+      "test": "OpenNotesUITests/MacPairingUITests/testVerifyMacResolutionAfterRestart",
+      "result": "Passed",
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "start": 1796322275.041,
+      "finish": 1796322297.161,
+      "device": {
+        "platform": "iOS Simulator",
+        "osVersion": "26.5",
+        "architecture": "arm64",
+        "modelName": "iPhone 17"
+      }
+    }
+  ],
+  "database": {
+    "principals": 1,
+    "devices": 2,
+    "note_changes": 9,
+    "pair_codes": 1
+  }
+}

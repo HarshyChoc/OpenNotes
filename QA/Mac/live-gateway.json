@@ -1,0 +1,16 @@
+{
+  "result": "Passed",
+  "passedTests": 1,
+  "failedTests": 0,
+  "skippedTests": 0,
+  "startTime": 1796322247.543,
+  "finishTime": 1796322264.258,
+  "totalTestCount": 1,
+  "cases": [
+    {
+      "name": "testRehearsalToCitedAnswer()",
+      "result": "Passed",
+      "duration": "5s"
+    }
+  ]
+}
