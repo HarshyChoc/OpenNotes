@@ -1,0 +1,78 @@
+#!/usr/bin/env python3
+"""Build, install and launch the companion for the current macOS user."""
+import argparse
+import json
+import os
+from pathlib import Path
+import plistlib
+import shutil
+import subprocess
+import sys
+import tempfile
+
+from local_gateway import ROOT, GATEWAY, start_gateway
+
+BUNDLE_ID = "build.opennotes.mac"
+APP = Path.home() / "Applications" / "OpenNotes.app"
+
+
+def install(product):
+    APP.parent.mkdir(exist_ok=True)
+    if APP.is_symlink():
+        raise SystemExit(f"An existing symlink occupies {APP}. Choose another location manually.")
+    if APP.exists():
+        plist = APP / "Contents" / "Info.plist"
+        if not plist.is_file() or plistlib.loads(plist.read_bytes()).get("CFBundleIdentifier") != BUNDLE_ID:
+            raise SystemExit(f"An unrelated app occupies {APP}. The new build is available at {product}.")
+        if subprocess.run(["pgrep","-f",str(APP / "Contents/MacOS/OpenNotesMac")],stdout=subprocess.DEVNULL).returncode == 0:
+            raise SystemExit("Quit OpenNotes on this Mac before updating its app bundle.")
+    with tempfile.TemporaryDirectory(prefix=".OpenNotes-",dir=APP.parent) as directory:
+        staged = Path(directory) / "OpenNotes.app"
+        previous = Path(directory) / "previous.app"
+        subprocess.run(["ditto",str(product),str(staged)],check=True)
+        subprocess.run(["codesign","--verify","--deep","--strict",str(staged)],check=True)
+        if APP.exists(): APP.rename(previous)
+        try:
+            staged.rename(APP)
+        except OSError:
+            if previous.exists(): previous.rename(APP)
+            raise
+
+
+def remember_server():
+    # Finder launches can restart the same installation after a reboot. Only
+    # the locations of the Python runtime and gateway are saved here.
+    folder = Path.home() / "Library/Application Support/OpenNotesGateway"
+    folder.mkdir(mode=0o700,parents=True,exist_ok=True)
+    python = ROOT / "Server/.venv/bin/python"
+    config = {"directory":str(ROOT/"Server"), "interpreter":str(python if python.is_file() else Path(sys.executable))}
+    with tempfile.NamedTemporaryFile('w',dir=folder,delete=False) as f:
+        json.dump(config,f)
+    os.replace(f.name,folder/"local.json")
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--derived-data',type=Path,default=Path(os.getenv("OPENNOTES_DERIVED_DATA",str(ROOT/".build"))))
+    parser.add_argument('--build-only',action='store_true',help='Produce the app without installing or launching it.')
+    parser.add_argument('--debug',action='store_true',help='Build with the debug-only audio fixture for tests.')
+    args=parser.parse_args()
+    if not shutil.which("xcodebuild"):
+        raise SystemExit("Install Xcode and select its developer directory.")
+    configuration = "Debug" if args.debug else "Release"
+    output = args.derived_data.expanduser().resolve()
+    subprocess.run(["xcodebuild","-quiet","-project",str(ROOT/"OpenNotes.xcodeproj"),"-scheme","OpenNotesMac",
+                    "-configuration",configuration,"-destination","platform=macOS","-derivedDataPath",str(output),"build"],check=True)
+    product = output / "Build/Products" / configuration / "OpenNotesMac.app"
+    if args.build_only:
+        print(product)
+        return
+    status = start_gateway()
+    install(product)
+    remember_server()
+    subprocess.run(["open",str(APP)],check=True)
+    print(f"Opened {APP} using {GATEWAY} ({'test fixture' if status.get('fixture') else 'OpenAI' if status.get('configured') else 'local drafts only'}).")
+
+
+if __name__ == "__main__":
+    main()

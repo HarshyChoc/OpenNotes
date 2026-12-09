@@ -1,0 +1,55 @@
+#!/usr/bin/env python3
+"""Build and open OpenNotes on an available iPhone simulator."""
+import argparse
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+
+ROOT = Path(__file__).resolve().parent.parent
+from local_gateway import GATEWAY, start_gateway
+
+
+def select_phone(requested):
+    inventory=json.loads(subprocess.check_output(["xcrun","simctl","list","devices","available","--json"]))
+    phones=[]
+    for runtime,devices in inventory["devices"].items():
+        if ".iOS-" not in runtime: continue
+        ver=runtime.rsplit(".iOS-",1)[1].split("-")
+        if not ver[0].isdigit() or int(ver[0]) < 18: continue
+        for device in devices:
+            if "iPhone" in device["name"] and device.get("isAvailable",False):
+                phones.append((device,tuple(int(x) for x in ver if x.isdigit())))
+    if requested:
+        selected=next((d for d,_ in phones if d["udid"]==requested or d["name"]==requested),None)
+        if not selected: raise SystemExit("The specified iPhone with iOS 18 or newer is unavailable.")
+        return selected
+    if not phones: raise SystemExit("Install an iOS 18 or newer iPhone simulator runtime in Xcode.")
+    return max(phones,key=lambda entry:(entry[0]["state"]=="Booted",entry[1],entry[0]["name"].endswith(" Pro")))[0]
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--device",help="Simulator UDID or exact name")
+    parser.add_argument("--derived-data",type=Path,default=Path(os.getenv("OPENNOTES_DERIVED_DATA",str(ROOT/".build"))))
+    args=parser.parse_args()
+    if not shutil.which("xcodebuild"): raise SystemExit("Xcode with an iPhone simulator runtime is required.")
+    device=select_phone(args.device)
+    status=start_gateway()
+    if status.get("fixture"): print("Gateway is in synthetic fixture mode.",flush=True)
+    elif not status["configured"]: print("Recording drafts are available. Add OPENAI_API_KEY to Server/.env and restart the gateway to generate notes.",flush=True)
+    uid=device["udid"]
+    subprocess.run(["xcrun","simctl","bootstatus",uid,"-b"],check=True)
+    build_dir=args.derived_data.expanduser().resolve()
+    subprocess.run(["xcodebuild","-quiet","-project",str(ROOT/"OpenNotes.xcodeproj"),"-scheme","OpenNotes",
+                    "-destination","id="+uid,"-configuration","Debug","-derivedDataPath",str(build_dir),"build"],check=True)
+    app=build_dir/"Build/Products/Debug-iphonesimulator/OpenNotes.app"
+    subprocess.run(["xcrun","simctl","install",uid,str(app)],check=True)
+    subprocess.run(["open","-a","Simulator","--args","-CurrentDeviceUDID",uid],check=True)
+    subprocess.run(["xcrun","simctl","launch",uid,"build.opennotes.ios"],check=True)
+    print(f"OpenNotes is installed on {device['name']}. Local gateway at {GATEWAY}.")
+
+
+if __name__ == "__main__":
+    main()
