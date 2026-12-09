@@ -1,0 +1,158 @@
+#!/usr/bin/env python3
+"""Exercise the actual Mac store and iOS UI against a fresh loopback fixture."""
+import argparse
+import json
+import os
+from pathlib import Path
+import plistlib
+import shutil
+import sqlite3
+import subprocess
+import sys
+import tempfile
+import urllib.request
+import uuid
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def command(*args):
+    subprocess.run(args, cwd=ROOT, check=True, stdin=subprocess.DEVNULL)
+
+
+def result(*args):
+    return json.loads(subprocess.check_output(args, cwd=ROOT))
+
+
+def build(dd, scheme, destination):
+    command("xcodebuild", "-quiet", "build-for-testing", "-project", "OpenNotes.xcodeproj",
+            "-scheme", scheme, "-configuration", "Debug", "-destination", destination,
+            "-derivedDataPath", dd)
+    products = dd / "Build/Products"
+    return max(products.glob(scheme + "_*.xctestrun"), key=lambda file: file.stat().st_mtime)
+
+
+def run_phase(spec, destination, test, env, output):
+    target = test.split("/")[0]
+    plan = plistlib.loads(spec.read_bytes())
+    config = plan[target]
+    config["EnvironmentVariables"].update(env)
+    if target == "OpenNotesMacTests":
+        config["CommandLineArguments"].append("-ui-testing")
+    # Keep the run file beside the original so Xcode resolves __TESTROOT__.
+    temporary = spec.with_name("pair-" + env["OPENNOTES_QA_SYNC_RUN"] + ".xctestrun")
+    bundle = output / (test.split("/")[-1] + ".xcresult")
+    try:
+        with temporary.open("xb") as stream:
+            plistlib.dump(plan, stream)
+        command("xcodebuild", "-quiet", "test-without-building", "-xctestrun", temporary,
+                "-destination", destination, "-parallel-testing-enabled", "NO",
+                "-only-testing:" + test, "-resultBundlePath", bundle)
+    finally:
+        temporary.unlink(missing_ok=True)
+    summary = result("xcrun", "xcresulttool", "get", "test-results", "summary", "--path", bundle)
+    if summary["passedTests"] != 1 or summary["totalTestCount"] != 1:
+        raise SystemExit("Expected exactly one passing case in " + str(bundle))
+    print("PASS", test, flush=True)
+    device = summary["devicesAndConfigurations"][0]["device"]
+    return {"test": test, "result": summary["result"], "passed": summary["passedTests"],
+            "failed": summary["failedTests"], "skipped": summary["skippedTests"],
+            "start": summary["startTime"], "finish": summary["finishTime"],
+            "device": {k: device[k] for k in ("platform", "osVersion", "architecture", "modelName")}}
+
+
+def verify_database(path, ids):
+    with sqlite3.connect(path.as_uri() + "?mode=ro", uri=True) as db:
+        counts = {table: db.execute("SELECT COUNT(*) FROM " + table).fetchone()[0]
+                  for table in ("principals", "devices", "note_changes", "pair_codes")}
+        if (counts["principals"], counts["devices"], counts["pair_codes"]) != (1, 2, 1):
+            raise SystemExit("Expected a single notebook with two devices and one code.")
+        if not db.execute("SELECT redeemed FROM pair_codes").fetchone()[0]:
+            raise SystemExit("No redeemed pairing code.")
+        rows = db.execute("SELECT meeting,payload FROM note_changes ORDER BY seq").fetchall()
+    history = {}
+    for mid, raw in rows:
+        meeting = json.loads(raw)
+        if meeting.get("audioFiles") or meeting.get("completedAudio"):
+            raise SystemExit("Device-local audio metadata reached the gateway.")
+        history.setdefault(mid, []).append(meeting)
+    if counts["note_changes"] != 9:
+        raise SystemExit("Expected exactly three revisions per completed note.")
+    if set(history) != {ids[k] for k in ("main", "trash", "conflict")}:
+        raise SystemExit("Expected exactly the three completed notes.")
+    main = history[ids["main"]]
+    if (main[-1]["title"] != "Reviewed on Mac" or main[-1]["summary"] != main[-2]["summary"]
+            or main[-1]["summary"].replace("Edited on iPhone.", "", 1) != main[0]["summary"]
+            or "Edited on iPhone." not in main[-1]["summary"]
+            or main[-1]["folderIDs"] != [ids["folder"]] or len(main) != 3):
+        raise SystemExit("Unexpected note revision, filing or edit history.")
+    for key in ("trash", "conflict"):
+        if [bool(m.get("deletedAt")) for m in history[ids[key]]] != [False, True, False]:
+            raise SystemExit("Missing delete and recovery revisions for " + key)
+    return counts
+
+
+def exercise(run, output, phone, mac, mobile, desktop, server):
+    greeting = server.stdout.readline().strip()
+    base = greeting.rsplit(" ", 1)[-1]
+    if not base.startswith("http://127.0.0.1:") or server.poll() is not None:
+        raise SystemExit("The isolated gateway did not start.")
+    with urllib.request.urlopen(base + "/v1/status", timeout=5) as response:
+        if json.load(response).get("fixture") is not True:
+            raise SystemExit("Gateway is not running in fixture mode.")
+    common = {"OPENNOTES_GATEWAY_URL": base, "OPENNOTES_MAC_SYNC_TEST": "1", "OPENNOTES_QA_SYNC_RUN": run.name}
+    host = dict(common, OPENNOTES_MAC_QA_ROOT=str(run))
+    mac_case = "OpenNotesMacTests/MacSyncTests/"
+    phone_case = "OpenNotesUITests/MacPairingUITests/"
+    phases = [run_phase(mac, desktop, mac_case + "testSeedAndOfferPairing", host, output)]
+    ids = json.loads((run / "pair.json").read_text())
+    code = ids.pop("code")
+    peer = {**common, **{"OPENNOTES_ID_" + key: value for key, value in ids.items()}}
+    phases.append(run_phase(phone, mobile, phone_case + "testRedeemEditAndTrash",
+                            dict(peer, OPENNOTES_PAIR_CODE=code), output))
+    phases.append(run_phase(mac, desktop, mac_case + "testReceiveEditsResolveConflictAndRestore", host, output))
+    phases.append(run_phase(phone, mobile, phone_case + "testVerifyMacResolutionAfterRestart", peer, output))
+    counts = verify_database(run / "collab.sqlite3", ids)
+    receipt = {"fixture": True, "phases": phases, "database": counts}
+    (output / "sync.json").write_text(json.dumps(receipt, indent=2) + "\n")
+    print("Verified persisted gateway history.", counts, flush=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--device", required=True, help="Dedicated iPhone simulator UDID")
+    parser.add_argument("--derived-data", type=Path, default=ROOT / ".build/MacSync")
+    parser.add_argument("--output", type=Path, help="New result directory (defaults to a temporary directory)")
+    args = parser.parse_args()
+    inventory = result("xcrun", "simctl", "list", "devices", "available", "--json")
+    if not any(d["udid"] == args.device and d["name"].startswith("iPhone")
+               for runtime, devices in inventory["devices"].items() if ".iOS-" in runtime for d in devices):
+        parser.error("Select an available iPhone simulator by UDID.")
+    os.umask(0o077)
+    output = args.output.resolve() if args.output else Path(tempfile.mkdtemp(prefix="mac-sync-results-"))
+    if args.output:
+        output.mkdir(parents=True, exist_ok=False)
+    print("Results:", output, flush=True)
+    mobile, desktop = "id=" + args.device, "platform=macOS,arch=arm64"
+    dd = args.derived_data.resolve()
+    mac = build(dd, "OpenNotesMac", desktop)
+    phone = build(dd, "OpenNotes", mobile)
+    with tempfile.TemporaryDirectory(prefix="mac-sync-") as tmp:
+        run = Path(tmp) / str(uuid.uuid4()).upper()
+        run.mkdir()
+        # Only Python sources are copied. The user's .env and databases are never loaded.
+        shutil.copytree(ROOT / "Server/opennotes_server", run / "opennotes_server",
+                        ignore=shutil.ignore_patterns("__pycache__", "*.pyc", ".env", "*.sqlite*"))
+        env = {"PATH": os.environ["PATH"], "OPENNOTES_PROVIDER": "fixture", "OPENNOTES_PORT": "0",
+               **{"OPENNOTES_" + name.upper() + "_DB": str(run / (name + ".sqlite3"))
+                  for name in ("collab", "receipts", "accounts", "calls")}}
+        with subprocess.Popen([sys.executable, "-m", "opennotes_server"], cwd=run, env=env,
+                              stdout=subprocess.PIPE, text=True) as server:
+            try:
+                exercise(run, output, phone, mac, mobile, desktop, server)
+            finally:
+                server.terminate()
+
+
+if __name__ == "__main__":
+    main()
