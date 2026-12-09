@@ -1,0 +1,7 @@
+include:
+  - project.yml
+targets:
+  OpenNotes:
+    dependencies:
+      - target: OpenNotesWatch
+        embed: true

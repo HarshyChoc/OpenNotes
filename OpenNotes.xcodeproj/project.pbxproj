@@ -1,0 +1,1581 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09808767AF3D6F7175C27203 /* TranscriptImport.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5B685238C7E94A9797E5AD6 /* TranscriptImport.swift */; };
+		0ADF9C229B6A9B1FE014556F /* OpenNotesWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B8469B0B881D0DF2D91D66B /* OpenNotesWidget.swift */; };
+		0D3E797C442C8A1A3F470336 /* CalendarAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06EE1BD54B77B53667D9E7FD /* CalendarAccess.swift */; };
+		0E30E67616C386168F604DC6 /* FoldersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26D898256D58EE5F28A8FBAB /* FoldersView.swift */; };
+		0E9D7DD66DA5A4DC219D034E /* LiveGatewayUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28424DAF936552CF3495EB00 /* LiveGatewayUITests.swift */; };
+		0EEB796EFE6E17F4035E897D /* MacRecipes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33222E18A3B545FF1A2BC706 /* MacRecipes.swift */; };
+		16C584A0A2C3DEF9F07219AF /* AudioChunks.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1654B5699DB6BC4E4975C02 /* AudioChunks.swift */; };
+		170EA41EA2847D149450FAA8 /* MeetingSharingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 423C3A294384E7913F03FE92 /* MeetingSharingView.swift */; };
+		17B85ADC0D2FF2FF71C60D54 /* VoiceTypingHandoff.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EB343A47AE05261D9E22E30 /* VoiceTypingHandoff.swift */; };
+		19EA27C5A157DE50F70792DB /* ComingUp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE9292D7F89A423DC20E5E42 /* ComingUp.swift */; };
+		1BCA305DD355E6331D2ECFD9 /* MacNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C2F2265FEA0F8D84F0F5066 /* MacNavigation.swift */; };
+		1D3D44476290ECC836B54358 /* SharedFolders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 134B523BC1D16D4388D4344F /* SharedFolders.swift */; };
+		2169E0C508B21A3BAFFE6EB2 /* WatchCaptureBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0759B430EA7A924D98DA688E /* WatchCaptureBridge.swift */; };
+		25E7F4E9B5A40CC5AF8BAC6D /* CallsBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EF073E6023D4D31ADB62E4F /* CallsBridge.swift */; };
+		2787AC725EE625D531AF1518 /* DeviceExperienceCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C1003878068693F833E4893 /* DeviceExperienceCoordinator.swift */; };
+		2A1703EA2CF45111FA342730 /* MacAudioTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C56BBF2C8A191A8AB343FAAF /* MacAudioTests.swift */; };
+		2E30BE68F5DC4AD3FE40F563 /* MeetingSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79D1ABFA385C2A6F871D6DE7 /* MeetingSheets.swift */; };
+		355165246AACAD7643F099B3 /* VoiceTypingHandoff.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EB343A47AE05261D9E22E30 /* VoiceTypingHandoff.swift */; };
+		36CE88E690FE91BA5FD50C93 /* VoiceTypingPreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFFA5C169496A3613D010885 /* VoiceTypingPreferencesView.swift */; };
+		391732B3FDE1FEF671178A48 /* CalendarAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06EE1BD54B77B53667D9E7FD /* CalendarAccess.swift */; };
+		391D0B80CB639A66DEEA640E /* MacSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE19AD4F3E7C68A15E89BC98 /* MacSettingsView.swift */; };
+		39A2897E346BDE9B08898672 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 043A7507EDC7C6446D347229 /* Assets.xcassets */; };
+		3DC7910558FC12EAEAA30D39 /* OpenNotesMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03284472F76E0061FC625950 /* OpenNotesMacApp.swift */; };
+		42A01BDC9A72A95A1B083E92 /* MacDevelopmentCredentials.swift in Sources */ = {isa = PBXBuildFile; fileRef = 040B82C73F4E5C0BAA944A6C /* MacDevelopmentCredentials.swift */; };
+		4305D19BD9AF4738AC774DF4 /* WatchQuickNoteComplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = 096DE079B1DC894AF4AB3A29 /* WatchQuickNoteComplication.swift */; };
+		430EC090D75A95A200B99717 /* MeetingSharingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 423C3A294384E7913F03FE92 /* MeetingSharingView.swift */; };
+		45C8A97AB43A652BFD03B79E /* OpenAIGateway.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53FAE550C73F3461DD8091C8 /* OpenAIGateway.swift */; };
+		4CFB93F6384A81035FFCE7C6 /* RecordingActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5719B2318353CE88592F4E14 /* RecordingActivityAttributes.swift */; };
+		4DCE2E5023A37DCAB80B4DEC /* ChatActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1DCCFA7D3422DFC15914F72 /* ChatActions.swift */; };
+		5220717A6AB19544F305FF0E /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC921CF5C200C32AB0239B4B /* HomeView.swift */; };
+		52DFB421DCE0E17E91D5C400 /* PairedChatSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E26C1FB4F94AC1B66069512 /* PairedChatSync.swift */; };
+		534B7BFDB3C0A90E5DFA28C6 /* CallsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B75F8D0D7FAF8AF9DDD67A23 /* CallsView.swift */; };
+		5D3D188FB11518776B99D107 /* MacShellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30482350AEC5E6C3EC2FE88D /* MacShellView.swift */; };
+		6131FA3FA85AE503DB764073 /* OpenNotesWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 751A8455603B3555F38E82E7 /* OpenNotesWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		65400A3C5B925B3C15A187AD /* MacChatTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E093A88799CFE26EC6344584 /* MacChatTests.swift */; };
+		659EF3E988220BF716E35E9F /* MacCommandPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8016A2E941CAFEAD83906867 /* MacCommandPalette.swift */; };
+		6DB007B0921325A719190FDF /* LibraryIndex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79BF5C6E170E8D4ACAD597A0 /* LibraryIndex.swift */; };
+		7271AAE2A8F867D618413945 /* TranscriptPane.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C9E39E779DDA9F83F066840 /* TranscriptPane.swift */; };
+		72D2CECBCA2A291B15B2E29F /* MacLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A190FCE9F0ED8CDFB7F55D31 /* MacLibraryView.swift */; };
+		778424364379A387445A6CD2 /* OpenNotesLifecycleUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B39CB7D1363AD91B46A6F1 /* OpenNotesLifecycleUITests.swift */; };
+		7CB8242BF2EC403C53241134 /* MacMeetingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4BF7B3B4B3BDE4F0F90595B /* MacMeetingView.swift */; };
+		8381032820BCB671E9A5A749 /* KeyboardDictationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B5AEEF3A2E34CE7065C0204 /* KeyboardDictationView.swift */; };
+		857B51FECFDE669D9C6B21A1 /* QA-Speech.m4a in Resources */ = {isa = PBXBuildFile; fileRef = AFA30EA0B4B1404237EB262A /* QA-Speech.m4a */; };
+		87A3B99BD981824CCDB376BB /* MacPairingUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 846868AF1F5AD5D2C9397D3C /* MacPairingUITests.swift */; };
+		87F3E9208FEE9FA7D531389D /* FolderSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE7D3F0750B9360D3931A469 /* FolderSheets.swift */; };
+		896722E1EC249109F8DC4BD5 /* MacChatFiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24F26613EE926FB6BFF0C81F /* MacChatFiles.swift */; };
+		8A3959552C2075A07F2AEC87 /* NoteMarkdown.swift in Sources */ = {isa = PBXBuildFile; fileRef = 282EB073FF89F22AD89B35DB /* NoteMarkdown.swift */; };
+		8C831A310493B3D12693F3F0 /* MacSyncTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A5D6799850AC98B7B81D826 /* MacSyncTests.swift */; };
+		8D23EB1AA7B8346E75F77415 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B8B19FEFF79FAF4EBE2970C /* SettingsView.swift */; };
+		8D4FAD983ED264B522B1F57E /* MacComposer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26E887CD75D564C3FB016796 /* MacComposer.swift */; };
+		8FA746C89852F2F93FCBC5AD /* PersonalizedText.swift in Sources */ = {isa = PBXBuildFile; fileRef = F192309D56D6DDD2BF6863C7 /* PersonalizedText.swift */; };
+		941F9262060815DABC982DFA /* MacLiveGatewayTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6A9B0AE0CC373D04C89C5C /* MacLiveGatewayTests.swift */; };
+		94CFA64FB9A22A44C274CFB2 /* AccountSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EBE20DE643878438D0ABE43 /* AccountSettingsView.swift */; };
+		964207EC1A6BA39408FAE0B9 /* MeetingRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D56DF54E2D67EE1D10C43E6 /* MeetingRecorder.swift */; };
+		96A92024C15B88764C5FB855 /* MarkdownEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F04892A4EEB6AF1D5D73FC27 /* MarkdownEditor.swift */; };
+		986B92E29EE8EDAE8655FBB7 /* MacSyncViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FFF6DE5F8D30284C0A7F99D /* MacSyncViews.swift */; };
+		9C9F2F79332267FEC9F0AE3B /* YearReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EA5954DD5CB40660D89A430 /* YearReviewView.swift */; };
+		A229903D4DCFE16E8156A9B2 /* MacLocalGateway.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390750D7A92AFE50EF590205 /* MacLocalGateway.swift */; };
+		A3C4F51685B7C21327D49C50 /* MeetingRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BA9BB7333C4277FDA1EB99D /* MeetingRecorder.swift */; };
+		A49F49755C0FE1D1976BC59B /* RecordingActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5719B2318353CE88592F4E14 /* RecordingActivityAttributes.swift */; };
+		A54AC40A8F0C907BBA488A6E /* MeetingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64B83CB7B5CEE54A0E94DE41 /* MeetingView.swift */; };
+		A7B09140EAA77D20921CFD9E /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C3EBF0835ACC6EB5D8C8D5A /* Models.swift */; };
+		AC92FF10353D621BFBB815E6 /* NotebookSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F7FACCDA980B75730DD175A /* NotebookSync.swift */; };
+		AE55088F45E5A808F2E0ABE7 /* MacChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 192F7CAF13A23C03BA4C544A /* MacChatView.swift */; };
+		B2B3139055B4CA55FA3C5D18 /* MacTranscriptImportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92E92AD0EF72C6D54C44FB74 /* MacTranscriptImportTests.swift */; };
+		B3A5DCC2E3F1F80E3B473D3F /* DataAndDesktopViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCD781BF13FBA53CE59CDB1A /* DataAndDesktopViews.swift */; };
+		BDEFE4B62B484AD3D72A34A4 /* OpenNotesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C40A8F4F3BEF15A984E1A558 /* OpenNotesApp.swift */; };
+		C6A9FF7EEBE7C0E3D71BD22B /* OpenNotesAppIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94ED612C753F004BD31EF7E5 /* OpenNotesAppIntents.swift */; };
+		C86840FB45C0D0C645AD58C9 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A86F9BBAEF73B303424E6893 /* ChatView.swift */; };
+		C9C97FCEC0EB3AD7B0B11491 /* SystemAudioCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5F5656B3E7DBB7E754C8EA3 /* SystemAudioCapture.swift */; };
+		CBAD8BB1F1B8A25709AC3E9B /* NotebookSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F7FACCDA980B75730DD175A /* NotebookSync.swift */; };
+		CF56F4FDF434617073219D40 /* SupportDiagnosticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCDD1133ED5FA3B050C9D8D5 /* SupportDiagnosticsView.swift */; };
+		CFF70F2996AA0BB9575958FF /* OpenAIGateway.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53FAE550C73F3461DD8091C8 /* OpenAIGateway.swift */; };
+		D124E3CC0EE061B74C8C7F92 /* NotesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDA3CAC22365D01ABCB42A4F /* NotesStore.swift */; };
+		D663645F4746FF0863B6863E /* OpenNotes.icns in Resources */ = {isa = PBXBuildFile; fileRef = 0D75FB602947D5DF028FEBF3 /* OpenNotes.icns */; };
+		D8F496D1DF39FB4B93D057ED /* OpenNotesWatchComplication.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A125C5D08BF5C4D1C28C4628 /* OpenNotesWatchComplication.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D91B6599AFC5079CF81AB46A /* SharingSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 194BF5DDF826A4B6883F64F2 /* SharingSession.swift */; };
+		DA701F6A63B62B0D61EA1E9D /* AccountSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EBE20DE643878438D0ABE43 /* AccountSettingsView.swift */; };
+		DC834490B795CDEF91B96629 /* QA-Speech.m4a in Resources */ = {isa = PBXBuildFile; fileRef = AFA30EA0B4B1404237EB262A /* QA-Speech.m4a */; };
+		DDE88F7808889341A539DD78 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7074DE4612B3102175CDE61D /* SearchView.swift */; };
+		DF336DF6ED2DE6858BB0D18E /* PairedNotebookUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EACD7F8C22954B4E62CE4A6E /* PairedNotebookUITests.swift */; };
+		E2376BFB85C046A489641974 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C3EBF0835ACC6EB5D8C8D5A /* Models.swift */; };
+		E2CE88A42D472531DC538B2A /* SharingSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 194BF5DDF826A4B6883F64F2 /* SharingSession.swift */; };
+		E337B9301845A33428768073 /* NoteMarkdown.swift in Sources */ = {isa = PBXBuildFile; fileRef = 282EB073FF89F22AD89B35DB /* NoteMarkdown.swift */; };
+		E592BD9F9D5169AD6C56E0EF /* WatchCaptureApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93D06776D978B8339C2C05A5 /* WatchCaptureApp.swift */; };
+		E829C73470582B868344B615 /* SharedFolders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 134B523BC1D16D4388D4344F /* SharedFolders.swift */; };
+		ECF58F0A7BDE19C4D6D7CF5D /* VoiceTypingKeyboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B727C539CDE3160B4778EB15 /* VoiceTypingKeyboardViewController.swift */; };
+		ECFBE34265D728EE32EAA18B /* MacNoteRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63BA0878DBA8FAD9DA6A6907 /* MacNoteRow.swift */; };
+		ED9DE791A9A9D8FFFFB96ADC /* VoiceTypingSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D5FC4F6C60091931C5D1607 /* VoiceTypingSetupView.swift */; };
+		F0337D762DA87B4C9B4AD94A /* NotebookLifecycleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBC1D536A07A1724AC3613ED /* NotebookLifecycleTests.swift */; };
+		F2DC888862B760ED49A50FEF /* CaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A371168B74C4CC6654DF84 /* CaptureView.swift */; };
+		F5EB70F955314905F6E106D9 /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7475953C1679FA0760407D0F /* Design.swift */; };
+		F75069C810B5108A3B009630 /* NotesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDA3CAC22365D01ABCB42A4F /* NotesStore.swift */; };
+		FA268516F289EEAC3B325D66 /* OpenNotesKeyboard.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 32CF381AAECDD14ADC56792A /* OpenNotesKeyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		FAF328B6CACAFF2246944322 /* DeviceShortcutRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B037D191116CC995300E54A /* DeviceShortcutRouter.swift */; };
+		FB662B19F403035B46106963 /* AudioChunks.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1654B5699DB6BC4E4975C02 /* AudioChunks.swift */; };
+		FFAE370E9EA47B1E0008955A /* ProductSettingsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 941024FFC4114618632BE5E3 /* ProductSettingsUITests.swift */; };
+		FFBBF154B63EFE2C6E320EB0 /* PairedChatSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E26C1FB4F94AC1B66069512 /* PairedChatSync.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		320945CE6CF0C8246A46FEEE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BA4F31D31F76CE0C09E7B134 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F04F6847DF3D804A9FDF7F4D;
+			remoteInfo = OpenNotes;
+		};
+		57AED8C2BFA2C5392302D3D6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BA4F31D31F76CE0C09E7B134 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 53FC8705DDF1F55E6D4741F3;
+			remoteInfo = OpenNotesWatchComplication;
+		};
+		71A0809FA79AB991B80530EF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BA4F31D31F76CE0C09E7B134 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 831CB0E2CAC56190112D681A;
+			remoteInfo = OpenNotesMac;
+		};
+		8AE5BD95D087C9B508697425 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BA4F31D31F76CE0C09E7B134 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F04F6847DF3D804A9FDF7F4D;
+			remoteInfo = OpenNotes;
+		};
+		98D2792B19861486EEDC853D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BA4F31D31F76CE0C09E7B134 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8EB51E7E1F6A8E864BAC39ED;
+			remoteInfo = OpenNotesWidgets;
+		};
+		EC243AD7A8901EA325F04C02 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BA4F31D31F76CE0C09E7B134 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AFD7B0D81D26B1BF1FA6A6FF;
+			remoteInfo = OpenNotesKeyboard;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		94450B081D3C66721DB2894E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D8F496D1DF39FB4B93D057ED /* OpenNotesWatchComplication.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B0A5758B51D5CA11CBECB220 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				6131FA3FA85AE503DB764073 /* OpenNotesWidgets.appex in Embed Foundation Extensions */,
+				FA268516F289EEAC3B325D66 /* OpenNotesKeyboard.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		03284472F76E0061FC625950 /* OpenNotesMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenNotesMacApp.swift; sourceTree = "<group>"; };
+		040B82C73F4E5C0BAA944A6C /* MacDevelopmentCredentials.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacDevelopmentCredentials.swift; sourceTree = "<group>"; };
+		043A7507EDC7C6446D347229 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		06EE1BD54B77B53667D9E7FD /* CalendarAccess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarAccess.swift; sourceTree = "<group>"; };
+		0759B430EA7A924D98DA688E /* WatchCaptureBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchCaptureBridge.swift; sourceTree = "<group>"; };
+		096DE079B1DC894AF4AB3A29 /* WatchQuickNoteComplication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchQuickNoteComplication.swift; sourceTree = "<group>"; };
+		0A5D6799850AC98B7B81D826 /* MacSyncTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacSyncTests.swift; sourceTree = "<group>"; };
+		0D75FB602947D5DF028FEBF3 /* OpenNotes.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = OpenNotes.icns; sourceTree = "<group>"; };
+		134B523BC1D16D4388D4344F /* SharedFolders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedFolders.swift; sourceTree = "<group>"; };
+		192F7CAF13A23C03BA4C544A /* MacChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacChatView.swift; sourceTree = "<group>"; };
+		194BF5DDF826A4B6883F64F2 /* SharingSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharingSession.swift; sourceTree = "<group>"; };
+		1B8469B0B881D0DF2D91D66B /* OpenNotesWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenNotesWidget.swift; sourceTree = "<group>"; };
+		1C3EBF0835ACC6EB5D8C8D5A /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		1EB343A47AE05261D9E22E30 /* VoiceTypingHandoff.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceTypingHandoff.swift; sourceTree = "<group>"; };
+		1EBE20DE643878438D0ABE43 /* AccountSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountSettingsView.swift; sourceTree = "<group>"; };
+		1F7FACCDA980B75730DD175A /* NotebookSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotebookSync.swift; sourceTree = "<group>"; };
+		24F26613EE926FB6BFF0C81F /* MacChatFiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacChatFiles.swift; sourceTree = "<group>"; };
+		26D898256D58EE5F28A8FBAB /* FoldersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoldersView.swift; sourceTree = "<group>"; };
+		26E887CD75D564C3FB016796 /* MacComposer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacComposer.swift; sourceTree = "<group>"; };
+		282EB073FF89F22AD89B35DB /* NoteMarkdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteMarkdown.swift; sourceTree = "<group>"; };
+		28424DAF936552CF3495EB00 /* LiveGatewayUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveGatewayUITests.swift; sourceTree = "<group>"; };
+		2B5AEEF3A2E34CE7065C0204 /* KeyboardDictationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardDictationView.swift; sourceTree = "<group>"; };
+		2C1003878068693F833E4893 /* DeviceExperienceCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceExperienceCoordinator.swift; sourceTree = "<group>"; };
+		30482350AEC5E6C3EC2FE88D /* MacShellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacShellView.swift; sourceTree = "<group>"; };
+		32CF381AAECDD14ADC56792A /* OpenNotesKeyboard.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = OpenNotesKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		33222E18A3B545FF1A2BC706 /* MacRecipes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacRecipes.swift; sourceTree = "<group>"; };
+		390750D7A92AFE50EF590205 /* MacLocalGateway.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacLocalGateway.swift; sourceTree = "<group>"; };
+		3C9E39E779DDA9F83F066840 /* TranscriptPane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptPane.swift; sourceTree = "<group>"; };
+		3EF073E6023D4D31ADB62E4F /* CallsBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallsBridge.swift; sourceTree = "<group>"; };
+		423C3A294384E7913F03FE92 /* MeetingSharingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingSharingView.swift; sourceTree = "<group>"; };
+		46217A04AAFE8B785A1117E5 /* OpenNotesMacTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OpenNotesMacTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		47DF022F870D8C2DFC2C3EE4 /* OpenNotes.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = OpenNotes.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4FFF6DE5F8D30284C0A7F99D /* MacSyncViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacSyncViews.swift; sourceTree = "<group>"; };
+		53FAE550C73F3461DD8091C8 /* OpenAIGateway.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIGateway.swift; sourceTree = "<group>"; };
+		5719B2318353CE88592F4E14 /* RecordingActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingActivityAttributes.swift; sourceTree = "<group>"; };
+		5D5FC4F6C60091931C5D1607 /* VoiceTypingSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceTypingSetupView.swift; sourceTree = "<group>"; };
+		5E26C1FB4F94AC1B66069512 /* PairedChatSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairedChatSync.swift; sourceTree = "<group>"; };
+		63BA0878DBA8FAD9DA6A6907 /* MacNoteRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacNoteRow.swift; sourceTree = "<group>"; };
+		64B83CB7B5CEE54A0E94DE41 /* MeetingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingView.swift; sourceTree = "<group>"; };
+		6EA5954DD5CB40660D89A430 /* YearReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YearReviewView.swift; sourceTree = "<group>"; };
+		7074DE4612B3102175CDE61D /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		7475953C1679FA0760407D0F /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		751A8455603B3555F38E82E7 /* OpenNotesWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = OpenNotesWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		79BF5C6E170E8D4ACAD597A0 /* LibraryIndex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryIndex.swift; sourceTree = "<group>"; };
+		79D1ABFA385C2A6F871D6DE7 /* MeetingSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingSheets.swift; sourceTree = "<group>"; };
+		7BA9BB7333C4277FDA1EB99D /* MeetingRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingRecorder.swift; sourceTree = "<group>"; };
+		8016A2E941CAFEAD83906867 /* MacCommandPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacCommandPalette.swift; sourceTree = "<group>"; };
+		846868AF1F5AD5D2C9397D3C /* MacPairingUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacPairingUITests.swift; sourceTree = "<group>"; };
+		8C2F2265FEA0F8D84F0F5066 /* MacNavigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacNavigation.swift; sourceTree = "<group>"; };
+		92E92AD0EF72C6D54C44FB74 /* MacTranscriptImportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacTranscriptImportTests.swift; sourceTree = "<group>"; };
+		93D06776D978B8339C2C05A5 /* WatchCaptureApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchCaptureApp.swift; sourceTree = "<group>"; };
+		941024FFC4114618632BE5E3 /* ProductSettingsUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductSettingsUITests.swift; sourceTree = "<group>"; };
+		94ED612C753F004BD31EF7E5 /* OpenNotesAppIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenNotesAppIntents.swift; sourceTree = "<group>"; };
+		9B037D191116CC995300E54A /* DeviceShortcutRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceShortcutRouter.swift; sourceTree = "<group>"; };
+		9B8B19FEFF79FAF4EBE2970C /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		9D56DF54E2D67EE1D10C43E6 /* MeetingRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingRecorder.swift; sourceTree = "<group>"; };
+		A125C5D08BF5C4D1C28C4628 /* OpenNotesWatchComplication.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = OpenNotesWatchComplication.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A190FCE9F0ED8CDFB7F55D31 /* MacLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacLibraryView.swift; sourceTree = "<group>"; };
+		A3A371168B74C4CC6654DF84 /* CaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureView.swift; sourceTree = "<group>"; };
+		A86F9BBAEF73B303424E6893 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		AC921CF5C200C32AB0239B4B /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		AE9292D7F89A423DC20E5E42 /* ComingUp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComingUp.swift; sourceTree = "<group>"; };
+		AFA30EA0B4B1404237EB262A /* QA-Speech.m4a */ = {isa = PBXFileReference; path = "QA-Speech.m4a"; sourceTree = "<group>"; };
+		B5B685238C7E94A9797E5AD6 /* TranscriptImport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptImport.swift; sourceTree = "<group>"; };
+		B727C539CDE3160B4778EB15 /* VoiceTypingKeyboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceTypingKeyboardViewController.swift; sourceTree = "<group>"; };
+		B75F8D0D7FAF8AF9DDD67A23 /* CallsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallsView.swift; sourceTree = "<group>"; };
+		BA9AFDDA29D2B15CB2436DEE /* OpenNotesUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = OpenNotesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB6A9B0AE0CC373D04C89C5C /* MacLiveGatewayTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacLiveGatewayTests.swift; sourceTree = "<group>"; };
+		BE19AD4F3E7C68A15E89BC98 /* MacSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacSettingsView.swift; sourceTree = "<group>"; };
+		BE7D3F0750B9360D3931A469 /* FolderSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderSheets.swift; sourceTree = "<group>"; };
+		BFB930657E1AD5327A0FE7CB /* OpenNotesWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenNotesWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BFFA5C169496A3613D010885 /* VoiceTypingPreferencesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceTypingPreferencesView.swift; sourceTree = "<group>"; };
+		C40A8F4F3BEF15A984E1A558 /* OpenNotesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenNotesApp.swift; sourceTree = "<group>"; };
+		C4B39CB7D1363AD91B46A6F1 /* OpenNotesLifecycleUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenNotesLifecycleUITests.swift; sourceTree = "<group>"; };
+		C56BBF2C8A191A8AB343FAAF /* MacAudioTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacAudioTests.swift; sourceTree = "<group>"; };
+		CCD781BF13FBA53CE59CDB1A /* DataAndDesktopViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataAndDesktopViews.swift; sourceTree = "<group>"; };
+		E093A88799CFE26EC6344584 /* MacChatTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacChatTests.swift; sourceTree = "<group>"; };
+		E1DCCFA7D3422DFC15914F72 /* ChatActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatActions.swift; sourceTree = "<group>"; };
+		EACD7F8C22954B4E62CE4A6E /* PairedNotebookUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairedNotebookUITests.swift; sourceTree = "<group>"; };
+		F04892A4EEB6AF1D5D73FC27 /* MarkdownEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownEditor.swift; sourceTree = "<group>"; };
+		F1654B5699DB6BC4E4975C02 /* AudioChunks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioChunks.swift; sourceTree = "<group>"; };
+		F192309D56D6DDD2BF6863C7 /* PersonalizedText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalizedText.swift; sourceTree = "<group>"; };
+		F4BF7B3B4B3BDE4F0F90595B /* MacMeetingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacMeetingView.swift; sourceTree = "<group>"; };
+		F53DBD26702BF757D48DD4FA /* OpenNotesTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = OpenNotesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F5F5656B3E7DBB7E754C8EA3 /* SystemAudioCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemAudioCapture.swift; sourceTree = "<group>"; };
+		FBC1D536A07A1724AC3613ED /* NotebookLifecycleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotebookLifecycleTests.swift; sourceTree = "<group>"; };
+		FBE3175491E4AF29D2690CE4 /* OpenNotesMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenNotesMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FCDD1133ED5FA3B050C9D8D5 /* SupportDiagnosticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupportDiagnosticsView.swift; sourceTree = "<group>"; };
+		FDA3CAC22365D01ABCB42A4F /* NotesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0616EDA33BB623BC755B77C0 /* Mac */ = {
+			isa = PBXGroup;
+			children = (
+				EDEFB486DF164F5EF720E682 /* App */,
+				99E95A65C0A12E70AF2DE6DD /* Audio */,
+				F4E3CEE41F33A9F9C135E686 /* Chat */,
+				DB90A5B1D186DEE0FE19291B /* Editor */,
+				421497FE8AA6A74B26E86F42 /* Resources */,
+				ADA751D6ACF419A3DEBB5BA7 /* Shell */,
+				21FCF2D408292D737869B472 /* Sync */,
+			);
+			path = Mac;
+			sourceTree = "<group>";
+		};
+		21FCF2D408292D737869B472 /* Sync */ = {
+			isa = PBXGroup;
+			children = (
+				040B82C73F4E5C0BAA944A6C /* MacDevelopmentCredentials.swift */,
+				4FFF6DE5F8D30284C0A7F99D /* MacSyncViews.swift */,
+			);
+			path = Sync;
+			sourceTree = "<group>";
+		};
+		223FF3351D2BF77476D368AA /* OpenNotes */ = {
+			isa = PBXGroup;
+			children = (
+				A3A371168B74C4CC6654DF84 /* CaptureView.swift */,
+				AC921CF5C200C32AB0239B4B /* HomeView.swift */,
+				64B83CB7B5CEE54A0E94DE41 /* MeetingView.swift */,
+				C40A8F4F3BEF15A984E1A558 /* OpenNotesApp.swift */,
+				7074DE4612B3102175CDE61D /* SearchView.swift */,
+				F89D260E1097239518745714 /* Account */,
+				49B340E6E8840756A93F60FA /* Calling */,
+				FC412808E90F02882F3B778E /* Core */,
+				65CDAFE6DEB36946590F0A7A /* Device */,
+				763845F9A00C8AC325D3A73F /* Extras */,
+				9117D620C2B1974E4713CA41 /* Resources */,
+				54700299D52A3BECDBC627CB /* Sharing */,
+				F0E977162672130764976316 /* UI */,
+			);
+			path = OpenNotes;
+			sourceTree = "<group>";
+		};
+		2EF65C23D057590F17F3E5C6 /* WatchComplication */ = {
+			isa = PBXGroup;
+			children = (
+				096DE079B1DC894AF4AB3A29 /* WatchQuickNoteComplication.swift */,
+			);
+			name = WatchComplication;
+			path = Extensions/WatchComplication;
+			sourceTree = "<group>";
+		};
+		3F07F024EADE1B21CEA491CB /* MacTests */ = {
+			isa = PBXGroup;
+			children = (
+				C56BBF2C8A191A8AB343FAAF /* MacAudioTests.swift */,
+				E093A88799CFE26EC6344584 /* MacChatTests.swift */,
+				BB6A9B0AE0CC373D04C89C5C /* MacLiveGatewayTests.swift */,
+				0A5D6799850AC98B7B81D826 /* MacSyncTests.swift */,
+				92E92AD0EF72C6D54C44FB74 /* MacTranscriptImportTests.swift */,
+			);
+			path = MacTests;
+			sourceTree = "<group>";
+		};
+		421497FE8AA6A74B26E86F42 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0D75FB602947D5DF028FEBF3 /* OpenNotes.icns */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		4273DF90EFDC297DE71DB124 /* Keyboard */ = {
+			isa = PBXGroup;
+			children = (
+				B727C539CDE3160B4778EB15 /* VoiceTypingKeyboardViewController.swift */,
+			);
+			name = Keyboard;
+			path = Extensions/Keyboard;
+			sourceTree = "<group>";
+		};
+		49B340E6E8840756A93F60FA /* Calling */ = {
+			isa = PBXGroup;
+			children = (
+				3EF073E6023D4D31ADB62E4F /* CallsBridge.swift */,
+				B75F8D0D7FAF8AF9DDD67A23 /* CallsView.swift */,
+			);
+			path = Calling;
+			sourceTree = "<group>";
+		};
+		54700299D52A3BECDBC627CB /* Sharing */ = {
+			isa = PBXGroup;
+			children = (
+				423C3A294384E7913F03FE92 /* MeetingSharingView.swift */,
+				1F7FACCDA980B75730DD175A /* NotebookSync.swift */,
+				5E26C1FB4F94AC1B66069512 /* PairedChatSync.swift */,
+				134B523BC1D16D4388D4344F /* SharedFolders.swift */,
+				194BF5DDF826A4B6883F64F2 /* SharingSession.swift */,
+			);
+			path = Sharing;
+			sourceTree = "<group>";
+		};
+		5A4920CF662E1D96A6FEAC02 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				1B8469B0B881D0DF2D91D66B /* OpenNotesWidget.swift */,
+			);
+			name = Widget;
+			path = Extensions/Widget;
+			sourceTree = "<group>";
+		};
+		65CDAFE6DEB36946590F0A7A /* Device */ = {
+			isa = PBXGroup;
+			children = (
+				06EE1BD54B77B53667D9E7FD /* CalendarAccess.swift */,
+				2B5AEEF3A2E34CE7065C0204 /* KeyboardDictationView.swift */,
+				BFFA5C169496A3613D010885 /* VoiceTypingPreferencesView.swift */,
+			);
+			path = Device;
+			sourceTree = "<group>";
+		};
+		763845F9A00C8AC325D3A73F /* Extras */ = {
+			isa = PBXGroup;
+			children = (
+				CCD781BF13FBA53CE59CDB1A /* DataAndDesktopViews.swift */,
+				F192309D56D6DDD2BF6863C7 /* PersonalizedText.swift */,
+				FCDD1133ED5FA3B050C9D8D5 /* SupportDiagnosticsView.swift */,
+				6EA5954DD5CB40660D89A430 /* YearReviewView.swift */,
+			);
+			path = Extras;
+			sourceTree = "<group>";
+		};
+		7D71E17B010A21A85522E842 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				2C1003878068693F833E4893 /* DeviceExperienceCoordinator.swift */,
+				9B037D191116CC995300E54A /* DeviceShortcutRouter.swift */,
+				94ED612C753F004BD31EF7E5 /* OpenNotesAppIntents.swift */,
+				5719B2318353CE88592F4E14 /* RecordingActivityAttributes.swift */,
+				1EB343A47AE05261D9E22E30 /* VoiceTypingHandoff.swift */,
+				5D5FC4F6C60091931C5D1607 /* VoiceTypingSetupView.swift */,
+				0759B430EA7A924D98DA688E /* WatchCaptureBridge.swift */,
+			);
+			name = Shared;
+			path = Extensions/Shared;
+			sourceTree = "<group>";
+		};
+		833994D5F2CF319A4C528FF6 /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+				93D06776D978B8339C2C05A5 /* WatchCaptureApp.swift */,
+			);
+			name = Watch;
+			path = Extensions/Watch;
+			sourceTree = "<group>";
+		};
+		9117D620C2B1974E4713CA41 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				043A7507EDC7C6446D347229 /* Assets.xcassets */,
+				AFA30EA0B4B1404237EB262A /* QA-Speech.m4a */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		99E95A65C0A12E70AF2DE6DD /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				9D56DF54E2D67EE1D10C43E6 /* MeetingRecorder.swift */,
+				F5F5656B3E7DBB7E754C8EA3 /* SystemAudioCapture.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		A2E6197BB80F0F10791EBE5A /* OpenNotesTests */ = {
+			isa = PBXGroup;
+			children = (
+				FBC1D536A07A1724AC3613ED /* NotebookLifecycleTests.swift */,
+			);
+			path = OpenNotesTests;
+			sourceTree = "<group>";
+		};
+		ADA751D6ACF419A3DEBB5BA7 /* Shell */ = {
+			isa = PBXGroup;
+			children = (
+				AE9292D7F89A423DC20E5E42 /* ComingUp.swift */,
+				BE7D3F0750B9360D3931A469 /* FolderSheets.swift */,
+				79BF5C6E170E8D4ACAD597A0 /* LibraryIndex.swift */,
+				8016A2E941CAFEAD83906867 /* MacCommandPalette.swift */,
+				A190FCE9F0ED8CDFB7F55D31 /* MacLibraryView.swift */,
+				63BA0878DBA8FAD9DA6A6907 /* MacNoteRow.swift */,
+				30482350AEC5E6C3EC2FE88D /* MacShellView.swift */,
+			);
+			path = Shell;
+			sourceTree = "<group>";
+		};
+		C8E0F3783DE1C7F609D0912C /* OpenNotesUITests */ = {
+			isa = PBXGroup;
+			children = (
+				28424DAF936552CF3495EB00 /* LiveGatewayUITests.swift */,
+				846868AF1F5AD5D2C9397D3C /* MacPairingUITests.swift */,
+				C4B39CB7D1363AD91B46A6F1 /* OpenNotesLifecycleUITests.swift */,
+				EACD7F8C22954B4E62CE4A6E /* PairedNotebookUITests.swift */,
+				941024FFC4114618632BE5E3 /* ProductSettingsUITests.swift */,
+			);
+			path = OpenNotesUITests;
+			sourceTree = "<group>";
+		};
+		DB90A5B1D186DEE0FE19291B /* Editor */ = {
+			isa = PBXGroup;
+			children = (
+				F4BF7B3B4B3BDE4F0F90595B /* MacMeetingView.swift */,
+				F04892A4EEB6AF1D5D73FC27 /* MarkdownEditor.swift */,
+				79D1ABFA385C2A6F871D6DE7 /* MeetingSheets.swift */,
+				B5B685238C7E94A9797E5AD6 /* TranscriptImport.swift */,
+				3C9E39E779DDA9F83F066840 /* TranscriptPane.swift */,
+			);
+			path = Editor;
+			sourceTree = "<group>";
+		};
+		E40C2914FED486CDA7A97B86 = {
+			isa = PBXGroup;
+			children = (
+				4273DF90EFDC297DE71DB124 /* Keyboard */,
+				0616EDA33BB623BC755B77C0 /* Mac */,
+				3F07F024EADE1B21CEA491CB /* MacTests */,
+				223FF3351D2BF77476D368AA /* OpenNotes */,
+				A2E6197BB80F0F10791EBE5A /* OpenNotesTests */,
+				C8E0F3783DE1C7F609D0912C /* OpenNotesUITests */,
+				7D71E17B010A21A85522E842 /* Shared */,
+				833994D5F2CF319A4C528FF6 /* Watch */,
+				2EF65C23D057590F17F3E5C6 /* WatchComplication */,
+				5A4920CF662E1D96A6FEAC02 /* Widget */,
+				E4E90595753903109C25CD0D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E4E90595753903109C25CD0D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				47DF022F870D8C2DFC2C3EE4 /* OpenNotes.app */,
+				32CF381AAECDD14ADC56792A /* OpenNotesKeyboard.appex */,
+				FBE3175491E4AF29D2690CE4 /* OpenNotesMac.app */,
+				46217A04AAFE8B785A1117E5 /* OpenNotesMacTests.xctest */,
+				F53DBD26702BF757D48DD4FA /* OpenNotesTests.xctest */,
+				BA9AFDDA29D2B15CB2436DEE /* OpenNotesUITests.xctest */,
+				BFB930657E1AD5327A0FE7CB /* OpenNotesWatch.app */,
+				A125C5D08BF5C4D1C28C4628 /* OpenNotesWatchComplication.appex */,
+				751A8455603B3555F38E82E7 /* OpenNotesWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EDEFB486DF164F5EF720E682 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				390750D7A92AFE50EF590205 /* MacLocalGateway.swift */,
+				8C2F2265FEA0F8D84F0F5066 /* MacNavigation.swift */,
+				BE19AD4F3E7C68A15E89BC98 /* MacSettingsView.swift */,
+				03284472F76E0061FC625950 /* OpenNotesMacApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		F0E977162672130764976316 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				E1DCCFA7D3422DFC15914F72 /* ChatActions.swift */,
+				A86F9BBAEF73B303424E6893 /* ChatView.swift */,
+				7475953C1679FA0760407D0F /* Design.swift */,
+				26D898256D58EE5F28A8FBAB /* FoldersView.swift */,
+				282EB073FF89F22AD89B35DB /* NoteMarkdown.swift */,
+				9B8B19FEFF79FAF4EBE2970C /* SettingsView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		F4E3CEE41F33A9F9C135E686 /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				24F26613EE926FB6BFF0C81F /* MacChatFiles.swift */,
+				192F7CAF13A23C03BA4C544A /* MacChatView.swift */,
+				26E887CD75D564C3FB016796 /* MacComposer.swift */,
+				33222E18A3B545FF1A2BC706 /* MacRecipes.swift */,
+			);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		F89D260E1097239518745714 /* Account */ = {
+			isa = PBXGroup;
+			children = (
+				1EBE20DE643878438D0ABE43 /* AccountSettingsView.swift */,
+			);
+			path = Account;
+			sourceTree = "<group>";
+		};
+		FC412808E90F02882F3B778E /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				F1654B5699DB6BC4E4975C02 /* AudioChunks.swift */,
+				7BA9BB7333C4277FDA1EB99D /* MeetingRecorder.swift */,
+				1C3EBF0835ACC6EB5D8C8D5A /* Models.swift */,
+				FDA3CAC22365D01ABCB42A4F /* NotesStore.swift */,
+				53FAE550C73F3461DD8091C8 /* OpenAIGateway.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0D79D268A714B12F6D1E4E99 /* OpenNotesUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8920113F6B66F304087102E6 /* Build configuration list for PBXNativeTarget "OpenNotesUITests" */;
+			buildPhases = (
+				601D1FA4F895C7702477B910 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9A85306D05F7A8CD6DAFAA79 /* PBXTargetDependency */,
+			);
+			name = OpenNotesUITests;
+			packageProductDependencies = (
+			);
+			productName = OpenNotesUITests;
+			productReference = BA9AFDDA29D2B15CB2436DEE /* OpenNotesUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		268D3518ECA81DCCF87F2433 /* OpenNotesWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7C0358299341E6CC9371D43A /* Build configuration list for PBXNativeTarget "OpenNotesWatch" */;
+			buildPhases = (
+				F271D14DDF5383FACC9A756A /* Sources */,
+				94450B081D3C66721DB2894E /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				643E409E51F02A5A3CE7A653 /* PBXTargetDependency */,
+			);
+			name = OpenNotesWatch;
+			packageProductDependencies = (
+			);
+			productName = OpenNotesWatch;
+			productReference = BFB930657E1AD5327A0FE7CB /* OpenNotesWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		53FC8705DDF1F55E6D4741F3 /* OpenNotesWatchComplication */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F798047A6672EB6E4D71EE25 /* Build configuration list for PBXNativeTarget "OpenNotesWatchComplication" */;
+			buildPhases = (
+				B82A24B456F25D985CBAD10C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpenNotesWatchComplication;
+			packageProductDependencies = (
+			);
+			productName = OpenNotesWatchComplication;
+			productReference = A125C5D08BF5C4D1C28C4628 /* OpenNotesWatchComplication.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		822B1E676F08F3BF60ABA28D /* OpenNotesMacTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7D3ED096CB8E5ABA4CA61F3A /* Build configuration list for PBXNativeTarget "OpenNotesMacTests" */;
+			buildPhases = (
+				29CBD2830AECD61EEBADEC6D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				41916D0F517FBCF85B342C70 /* PBXTargetDependency */,
+			);
+			name = OpenNotesMacTests;
+			packageProductDependencies = (
+			);
+			productName = OpenNotesMacTests;
+			productReference = 46217A04AAFE8B785A1117E5 /* OpenNotesMacTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		831CB0E2CAC56190112D681A /* OpenNotesMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF1A25F2F26D95CA867C173C /* Build configuration list for PBXNativeTarget "OpenNotesMac" */;
+			buildPhases = (
+				D4BF453EA36C4F0672292BAF /* Sources */,
+				56AE3BB2398822B03B748935 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpenNotesMac;
+			packageProductDependencies = (
+			);
+			productName = OpenNotesMac;
+			productReference = FBE3175491E4AF29D2690CE4 /* OpenNotesMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8EB51E7E1F6A8E864BAC39ED /* OpenNotesWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C109F342B083C8AEB92E329D /* Build configuration list for PBXNativeTarget "OpenNotesWidgets" */;
+			buildPhases = (
+				4B3380EAA79B909C906D5CD3 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpenNotesWidgets;
+			packageProductDependencies = (
+			);
+			productName = OpenNotesWidgets;
+			productReference = 751A8455603B3555F38E82E7 /* OpenNotesWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		AFD7B0D81D26B1BF1FA6A6FF /* OpenNotesKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 360C05F8C59D52333FBCF6A2 /* Build configuration list for PBXNativeTarget "OpenNotesKeyboard" */;
+			buildPhases = (
+				20EF665622F9CDD15950CFDB /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpenNotesKeyboard;
+			packageProductDependencies = (
+			);
+			productName = OpenNotesKeyboard;
+			productReference = 32CF381AAECDD14ADC56792A /* OpenNotesKeyboard.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F04F6847DF3D804A9FDF7F4D /* OpenNotes */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E2EA99AC62BCA20B64816355 /* Build configuration list for PBXNativeTarget "OpenNotes" */;
+			buildPhases = (
+				D9C88F8BFD7921C8068058A2 /* Sources */,
+				2260AC9166066D1C27F4A740 /* Resources */,
+				B0A5758B51D5CA11CBECB220 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CC9C3CA78E3D51EE21B26603 /* PBXTargetDependency */,
+				FCDAB959E044843E2A94EF39 /* PBXTargetDependency */,
+			);
+			name = OpenNotes;
+			packageProductDependencies = (
+			);
+			productName = OpenNotes;
+			productReference = 47DF022F870D8C2DFC2C3EE4 /* OpenNotes.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F7B841A133AB40631A4EA8B1 /* OpenNotesTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CDB0ADFBB5FF793B55CD6C80 /* Build configuration list for PBXNativeTarget "OpenNotesTests" */;
+			buildPhases = (
+				1A170DF4CDC7C2F4D10A724F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				01A7FF6230740274D449E153 /* PBXTargetDependency */,
+			);
+			name = OpenNotesTests;
+			packageProductDependencies = (
+			);
+			productName = OpenNotesTests;
+			productReference = F53DBD26702BF757D48DD4FA /* OpenNotesTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BA4F31D31F76CE0C09E7B134 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					0D79D268A714B12F6D1E4E99 = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = F04F6847DF3D804A9FDF7F4D;
+					};
+					268D3518ECA81DCCF87F2433 = {
+						ProvisioningStyle = Automatic;
+					};
+					53FC8705DDF1F55E6D4741F3 = {
+						ProvisioningStyle = Automatic;
+					};
+					822B1E676F08F3BF60ABA28D = {
+						ProvisioningStyle = Manual;
+					};
+					831CB0E2CAC56190112D681A = {
+						ProvisioningStyle = Manual;
+					};
+					8EB51E7E1F6A8E864BAC39ED = {
+						ProvisioningStyle = Automatic;
+					};
+					AFD7B0D81D26B1BF1FA6A6FF = {
+						ProvisioningStyle = Automatic;
+					};
+					F04F6847DF3D804A9FDF7F4D = {
+						ProvisioningStyle = Automatic;
+					};
+					F7B841A133AB40631A4EA8B1 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 5B0EB2D43C9B4D35C7497CDE /* Build configuration list for PBXProject "OpenNotes" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E40C2914FED486CDA7A97B86;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F04F6847DF3D804A9FDF7F4D /* OpenNotes */,
+				AFD7B0D81D26B1BF1FA6A6FF /* OpenNotesKeyboard */,
+				831CB0E2CAC56190112D681A /* OpenNotesMac */,
+				822B1E676F08F3BF60ABA28D /* OpenNotesMacTests */,
+				F7B841A133AB40631A4EA8B1 /* OpenNotesTests */,
+				0D79D268A714B12F6D1E4E99 /* OpenNotesUITests */,
+				268D3518ECA81DCCF87F2433 /* OpenNotesWatch */,
+				53FC8705DDF1F55E6D4741F3 /* OpenNotesWatchComplication */,
+				8EB51E7E1F6A8E864BAC39ED /* OpenNotesWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2260AC9166066D1C27F4A740 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39A2897E346BDE9B08898672 /* Assets.xcassets in Resources */,
+				DC834490B795CDEF91B96629 /* QA-Speech.m4a in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		56AE3BB2398822B03B748935 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D663645F4746FF0863B6863E /* OpenNotes.icns in Resources */,
+				857B51FECFDE669D9C6B21A1 /* QA-Speech.m4a in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A170DF4CDC7C2F4D10A724F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0337D762DA87B4C9B4AD94A /* NotebookLifecycleTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		20EF665622F9CDD15950CFDB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				355165246AACAD7643F099B3 /* VoiceTypingHandoff.swift in Sources */,
+				ECF58F0A7BDE19C4D6D7CF5D /* VoiceTypingKeyboardViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		29CBD2830AECD61EEBADEC6D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2A1703EA2CF45111FA342730 /* MacAudioTests.swift in Sources */,
+				65400A3C5B925B3C15A187AD /* MacChatTests.swift in Sources */,
+				941F9262060815DABC982DFA /* MacLiveGatewayTests.swift in Sources */,
+				8C831A310493B3D12693F3F0 /* MacSyncTests.swift in Sources */,
+				B2B3139055B4CA55FA3C5D18 /* MacTranscriptImportTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4B3380EAA79B909C906D5CD3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0ADF9C229B6A9B1FE014556F /* OpenNotesWidget.swift in Sources */,
+				4CFB93F6384A81035FFCE7C6 /* RecordingActivityAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		601D1FA4F895C7702477B910 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0E9D7DD66DA5A4DC219D034E /* LiveGatewayUITests.swift in Sources */,
+				87A3B99BD981824CCDB376BB /* MacPairingUITests.swift in Sources */,
+				778424364379A387445A6CD2 /* OpenNotesLifecycleUITests.swift in Sources */,
+				DF336DF6ED2DE6858BB0D18E /* PairedNotebookUITests.swift in Sources */,
+				FFAE370E9EA47B1E0008955A /* ProductSettingsUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B82A24B456F25D985CBAD10C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4305D19BD9AF4738AC774DF4 /* WatchQuickNoteComplication.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4BF453EA36C4F0672292BAF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA701F6A63B62B0D61EA1E9D /* AccountSettingsView.swift in Sources */,
+				16C584A0A2C3DEF9F07219AF /* AudioChunks.swift in Sources */,
+				0D3E797C442C8A1A3F470336 /* CalendarAccess.swift in Sources */,
+				19EA27C5A157DE50F70792DB /* ComingUp.swift in Sources */,
+				87F3E9208FEE9FA7D531389D /* FolderSheets.swift in Sources */,
+				6DB007B0921325A719190FDF /* LibraryIndex.swift in Sources */,
+				896722E1EC249109F8DC4BD5 /* MacChatFiles.swift in Sources */,
+				AE55088F45E5A808F2E0ABE7 /* MacChatView.swift in Sources */,
+				659EF3E988220BF716E35E9F /* MacCommandPalette.swift in Sources */,
+				8D4FAD983ED264B522B1F57E /* MacComposer.swift in Sources */,
+				42A01BDC9A72A95A1B083E92 /* MacDevelopmentCredentials.swift in Sources */,
+				72D2CECBCA2A291B15B2E29F /* MacLibraryView.swift in Sources */,
+				A229903D4DCFE16E8156A9B2 /* MacLocalGateway.swift in Sources */,
+				7CB8242BF2EC403C53241134 /* MacMeetingView.swift in Sources */,
+				1BCA305DD355E6331D2ECFD9 /* MacNavigation.swift in Sources */,
+				ECFBE34265D728EE32EAA18B /* MacNoteRow.swift in Sources */,
+				0EEB796EFE6E17F4035E897D /* MacRecipes.swift in Sources */,
+				391D0B80CB639A66DEEA640E /* MacSettingsView.swift in Sources */,
+				5D3D188FB11518776B99D107 /* MacShellView.swift in Sources */,
+				986B92E29EE8EDAE8655FBB7 /* MacSyncViews.swift in Sources */,
+				96A92024C15B88764C5FB855 /* MarkdownEditor.swift in Sources */,
+				964207EC1A6BA39408FAE0B9 /* MeetingRecorder.swift in Sources */,
+				170EA41EA2847D149450FAA8 /* MeetingSharingView.swift in Sources */,
+				2E30BE68F5DC4AD3FE40F563 /* MeetingSheets.swift in Sources */,
+				E2376BFB85C046A489641974 /* Models.swift in Sources */,
+				8A3959552C2075A07F2AEC87 /* NoteMarkdown.swift in Sources */,
+				AC92FF10353D621BFBB815E6 /* NotebookSync.swift in Sources */,
+				F75069C810B5108A3B009630 /* NotesStore.swift in Sources */,
+				CFF70F2996AA0BB9575958FF /* OpenAIGateway.swift in Sources */,
+				3DC7910558FC12EAEAA30D39 /* OpenNotesMacApp.swift in Sources */,
+				FFBBF154B63EFE2C6E320EB0 /* PairedChatSync.swift in Sources */,
+				1D3D44476290ECC836B54358 /* SharedFolders.swift in Sources */,
+				D91B6599AFC5079CF81AB46A /* SharingSession.swift in Sources */,
+				C9C97FCEC0EB3AD7B0B11491 /* SystemAudioCapture.swift in Sources */,
+				09808767AF3D6F7175C27203 /* TranscriptImport.swift in Sources */,
+				7271AAE2A8F867D618413945 /* TranscriptPane.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9C88F8BFD7921C8068058A2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				94CFA64FB9A22A44C274CFB2 /* AccountSettingsView.swift in Sources */,
+				FB662B19F403035B46106963 /* AudioChunks.swift in Sources */,
+				391732B3FDE1FEF671178A48 /* CalendarAccess.swift in Sources */,
+				25E7F4E9B5A40CC5AF8BAC6D /* CallsBridge.swift in Sources */,
+				534B7BFDB3C0A90E5DFA28C6 /* CallsView.swift in Sources */,
+				F2DC888862B760ED49A50FEF /* CaptureView.swift in Sources */,
+				4DCE2E5023A37DCAB80B4DEC /* ChatActions.swift in Sources */,
+				C86840FB45C0D0C645AD58C9 /* ChatView.swift in Sources */,
+				B3A5DCC2E3F1F80E3B473D3F /* DataAndDesktopViews.swift in Sources */,
+				F5EB70F955314905F6E106D9 /* Design.swift in Sources */,
+				2787AC725EE625D531AF1518 /* DeviceExperienceCoordinator.swift in Sources */,
+				FAF328B6CACAFF2246944322 /* DeviceShortcutRouter.swift in Sources */,
+				0E30E67616C386168F604DC6 /* FoldersView.swift in Sources */,
+				5220717A6AB19544F305FF0E /* HomeView.swift in Sources */,
+				8381032820BCB671E9A5A749 /* KeyboardDictationView.swift in Sources */,
+				A3C4F51685B7C21327D49C50 /* MeetingRecorder.swift in Sources */,
+				430EC090D75A95A200B99717 /* MeetingSharingView.swift in Sources */,
+				A54AC40A8F0C907BBA488A6E /* MeetingView.swift in Sources */,
+				A7B09140EAA77D20921CFD9E /* Models.swift in Sources */,
+				E337B9301845A33428768073 /* NoteMarkdown.swift in Sources */,
+				CBAD8BB1F1B8A25709AC3E9B /* NotebookSync.swift in Sources */,
+				D124E3CC0EE061B74C8C7F92 /* NotesStore.swift in Sources */,
+				45C8A97AB43A652BFD03B79E /* OpenAIGateway.swift in Sources */,
+				BDEFE4B62B484AD3D72A34A4 /* OpenNotesApp.swift in Sources */,
+				C6A9FF7EEBE7C0E3D71BD22B /* OpenNotesAppIntents.swift in Sources */,
+				52DFB421DCE0E17E91D5C400 /* PairedChatSync.swift in Sources */,
+				8FA746C89852F2F93FCBC5AD /* PersonalizedText.swift in Sources */,
+				A49F49755C0FE1D1976BC59B /* RecordingActivityAttributes.swift in Sources */,
+				DDE88F7808889341A539DD78 /* SearchView.swift in Sources */,
+				8D23EB1AA7B8346E75F77415 /* SettingsView.swift in Sources */,
+				E829C73470582B868344B615 /* SharedFolders.swift in Sources */,
+				E2CE88A42D472531DC538B2A /* SharingSession.swift in Sources */,
+				CF56F4FDF434617073219D40 /* SupportDiagnosticsView.swift in Sources */,
+				17B85ADC0D2FF2FF71C60D54 /* VoiceTypingHandoff.swift in Sources */,
+				36CE88E690FE91BA5FD50C93 /* VoiceTypingPreferencesView.swift in Sources */,
+				ED9DE791A9A9D8FFFFB96ADC /* VoiceTypingSetupView.swift in Sources */,
+				2169E0C508B21A3BAFFE6EB2 /* WatchCaptureBridge.swift in Sources */,
+				9C9F2F79332267FEC9F0AE3B /* YearReviewView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F271D14DDF5383FACC9A756A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E592BD9F9D5169AD6C56E0EF /* WatchCaptureApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		01A7FF6230740274D449E153 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F04F6847DF3D804A9FDF7F4D /* OpenNotes */;
+			targetProxy = 8AE5BD95D087C9B508697425 /* PBXContainerItemProxy */;
+		};
+		41916D0F517FBCF85B342C70 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 831CB0E2CAC56190112D681A /* OpenNotesMac */;
+			targetProxy = 71A0809FA79AB991B80530EF /* PBXContainerItemProxy */;
+		};
+		643E409E51F02A5A3CE7A653 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 53FC8705DDF1F55E6D4741F3 /* OpenNotesWatchComplication */;
+			targetProxy = 57AED8C2BFA2C5392302D3D6 /* PBXContainerItemProxy */;
+		};
+		9A85306D05F7A8CD6DAFAA79 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F04F6847DF3D804A9FDF7F4D /* OpenNotes */;
+			targetProxy = 320945CE6CF0C8246A46FEEE /* PBXContainerItemProxy */;
+		};
+		CC9C3CA78E3D51EE21B26603 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8EB51E7E1F6A8E864BAC39ED /* OpenNotesWidgets */;
+			targetProxy = 98D2792B19861486EEDC853D /* PBXContainerItemProxy */;
+		};
+		FCDAB959E044843E2A94EF39 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AFD7B0D81D26B1BF1FA6A6FF /* OpenNotesKeyboard */;
+			targetProxy = EC243AD7A8901EA325F04C02 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		13CAAD629E32DA30222C85C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Extensions/Keyboard/OpenNotesKeyboard.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Extensions/Keyboard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = build.opennotes.ios.keyboard;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		1D99C9F89D3EDC2B35CABE2C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Extensions/Keyboard/OpenNotesKeyboard.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Extensions/Keyboard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = build.opennotes.ios.keyboard;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		3309BD89C30C7EEECEDEF23C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Extensions/WatchComplication/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = build.opennotes.ios.watchkitapp.complication;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		3799B5A3C2993647F6624554 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
+		48EBF6FAC511339EFD995528 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = build.opennotes.ios.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OpenNotes.app/OpenNotes";
+			};
+			name = Release;
+		};
+		5A60D44E776CE60536C008CC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Mac/Resources/OpenNotesMac.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				EXCLUDED_SOURCE_FILE_NAMES = "QA-Speech.m4a";
+				INFOPLIST_FILE = Mac/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = build.opennotes.mac;
+				PRODUCT_MODULE_NAME = OpenNotesMac;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		6613E180EF01FD003216180E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = build.opennotes.mac.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OpenNotesMac.app/Contents/MacOS/OpenNotesMac";
+			};
+			name = Debug;
+		};
+		71C5F022CC9EE59AABCDB448 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = build.opennotes.ios.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = OpenNotes;
+			};
+			name = Release;
+		};
+		79B49CC4CB71C9553C8C6840 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Extensions/WatchComplication/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = build.opennotes.ios.watchkitapp.complication;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		7A87FA359CCAB7B616F14C9B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Extensions/Watch/OpenNotesWatch.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Extensions/Watch/Info.plist;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = build.opennotes.ios;
+				PRODUCT_BUNDLE_IDENTIFIER = build.opennotes.ios.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		9CD4DAF61658BA83E083FA52 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Extensions/Widget/OpenNotesWidget.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Extensions/Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = build.opennotes.ios.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A37068E100E18BC5F1776890 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = build.opennotes.ios.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = OpenNotes;
+			};
+			name = Debug;
+		};
+		AA68C517339401EB2C0D39C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Extensions/Watch/OpenNotesWatch.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Extensions/Watch/Info.plist;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = build.opennotes.ios;
+				PRODUCT_BUNDLE_IDENTIFIER = build.opennotes.ios.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		AB6E017EC0DA51475F48D056 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = OpenNotes/Resources/OpenNotes.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				EXCLUDED_SOURCE_FILE_NAMES = "QA-Speech.m4a";
+				INFOPLIST_FILE = OpenNotes/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = build.opennotes.ios;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B2FC7549BA12970C0A92E9F4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Extensions/Widget/OpenNotesWidget.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Extensions/Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = build.opennotes.ios.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BB2ED60783E3B87EE36B5FFA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = build.opennotes.mac.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OpenNotesMac.app/Contents/MacOS/OpenNotesMac";
+			};
+			name = Release;
+		};
+		CC13856B17B465C66E97CAB9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = build.opennotes.ios.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OpenNotes.app/OpenNotes";
+			};
+			name = Debug;
+		};
+		E4884F9E6CF3E9FA772DC8C5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = OpenNotes/Resources/OpenNotes.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = OpenNotes/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = build.opennotes.ios;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		E9E5BFE8C675D9DE3F55BF40 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Mac/Resources/OpenNotesMac.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = Mac/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = build.opennotes.mac;
+				PRODUCT_MODULE_NAME = OpenNotesMac;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		F02B55ECAD3160E699B2B7C7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		360C05F8C59D52333FBCF6A2 /* Build configuration list for PBXNativeTarget "OpenNotesKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13CAAD629E32DA30222C85C4 /* Debug */,
+				1D99C9F89D3EDC2B35CABE2C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5B0EB2D43C9B4D35C7497CDE /* Build configuration list for PBXProject "OpenNotes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F02B55ECAD3160E699B2B7C7 /* Debug */,
+				3799B5A3C2993647F6624554 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7C0358299341E6CC9371D43A /* Build configuration list for PBXNativeTarget "OpenNotesWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7A87FA359CCAB7B616F14C9B /* Debug */,
+				AA68C517339401EB2C0D39C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7D3ED096CB8E5ABA4CA61F3A /* Build configuration list for PBXNativeTarget "OpenNotesMacTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6613E180EF01FD003216180E /* Debug */,
+				BB2ED60783E3B87EE36B5FFA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8920113F6B66F304087102E6 /* Build configuration list for PBXNativeTarget "OpenNotesUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A37068E100E18BC5F1776890 /* Debug */,
+				71C5F022CC9EE59AABCDB448 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AF1A25F2F26D95CA867C173C /* Build configuration list for PBXNativeTarget "OpenNotesMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E9E5BFE8C675D9DE3F55BF40 /* Debug */,
+				5A60D44E776CE60536C008CC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C109F342B083C8AEB92E329D /* Build configuration list for PBXNativeTarget "OpenNotesWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B2FC7549BA12970C0A92E9F4 /* Debug */,
+				9CD4DAF61658BA83E083FA52 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CDB0ADFBB5FF793B55CD6C80 /* Build configuration list for PBXNativeTarget "OpenNotesTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC13856B17B465C66E97CAB9 /* Debug */,
+				48EBF6FAC511339EFD995528 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E2EA99AC62BCA20B64816355 /* Build configuration list for PBXNativeTarget "OpenNotes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4884F9E6CF3E9FA772DC8C5 /* Debug */,
+				AB6E017EC0DA51475F48D056 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F798047A6672EB6E4D71EE25 /* Build configuration list for PBXNativeTarget "OpenNotesWatchComplication" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				79B49CC4CB71C9553C8C6840 /* Debug */,
+				3309BD89C30C7EEECEDEF23C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BA4F31D31F76CE0C09E7B134 /* Project object */;
+}

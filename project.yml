@@ -1,0 +1,200 @@
+name: OpenNotes
+options:
+  xcodeVersion: "26.6"
+  deploymentTarget:
+    iOS: "18.0"
+    watchOS: "11.0"
+    macOS: "15.0"
+settings:
+  base:
+    SWIFT_VERSION: 5.0
+    MARKETING_VERSION: 1.0.0
+    CURRENT_PROJECT_VERSION: 1
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    CODE_SIGN_STYLE: Automatic
+targets:
+  OpenNotesMac:
+    type: application
+    platform: macOS
+    sources:
+      - path: Mac
+        excludes: ["Resources/Info.plist", "Resources/OpenNotesMac.entitlements"]
+      - path: OpenNotes/Core
+        excludes: ["MeetingRecorder.swift"]
+      - OpenNotes/Device/CalendarAccess.swift
+      - OpenNotes/Sharing
+      - OpenNotes/Account
+      - OpenNotes/UI/NoteMarkdown.swift
+      - OpenNotes/Resources/QA-Speech.m4a
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: build.opennotes.mac
+        INFOPLIST_FILE: Mac/Resources/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Mac/Resources/OpenNotesMac.entitlements
+        PRODUCT_MODULE_NAME: OpenNotesMac
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
+        MACOSX_DEPLOYMENT_TARGET: "15.0"
+        ENABLE_APP_SANDBOX: NO
+      configs:
+        Release:
+          EXCLUDED_SOURCE_FILE_NAMES: QA-Speech.m4a
+  OpenNotesMacTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [MacTests]
+    dependencies:
+      - target: OpenNotesMac
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: build.opennotes.mac.tests
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/OpenNotesMac.app/Contents/MacOS/OpenNotesMac"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+  OpenNotes:
+    type: application
+    platform: iOS
+    sources:
+      - path: OpenNotes
+        excludes: ["Resources/Info.plist", "Resources/OpenNotes.entitlements"]
+      - path: Extensions/Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: build.opennotes.ios
+        INFOPLIST_FILE: OpenNotes/Resources/Info.plist
+        CODE_SIGN_ENTITLEMENTS: OpenNotes/Resources/OpenNotes.entitlements
+        TARGETED_DEVICE_FAMILY: 1
+        SUPPORTS_MACCATALYST: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      configs:
+        Release:
+          EXCLUDED_SOURCE_FILE_NAMES: QA-Speech.m4a
+    dependencies:
+      - target: OpenNotesWidgets
+        embed: true
+      - target: OpenNotesKeyboard
+        embed: true
+  OpenNotesWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Extensions/Widget
+        excludes: ["Info.plist", "*.entitlements"]
+      - Extensions/Shared/RecordingActivityAttributes.swift
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: 1
+        PRODUCT_BUNDLE_IDENTIFIER: build.opennotes.ios.widgets
+        INFOPLIST_FILE: Extensions/Widget/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Extensions/Widget/OpenNotesWidget.entitlements
+        GENERATE_INFOPLIST_FILE: YES
+        SKIP_INSTALL: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
+  OpenNotesKeyboard:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Extensions/Keyboard
+        excludes: ["Info.plist", "*.entitlements"]
+      - Extensions/Shared/VoiceTypingHandoff.swift
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: 1
+        PRODUCT_BUNDLE_IDENTIFIER: build.opennotes.ios.keyboard
+        INFOPLIST_FILE: Extensions/Keyboard/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Extensions/Keyboard/OpenNotesKeyboard.entitlements
+        GENERATE_INFOPLIST_FILE: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SKIP_INSTALL: YES
+  OpenNotesWatch:
+    type: application
+    platform: watchOS
+    dependencies:
+      - target: OpenNotesWatchComplication
+        embed: true
+    sources:
+      - path: Extensions/Watch
+        excludes: ["Info.plist", "*.entitlements"]
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: 4
+        PRODUCT_BUNDLE_IDENTIFIER: build.opennotes.ios.watchkitapp
+        INFOPLIST_FILE: Extensions/Watch/Info.plist
+        INFOPLIST_KEY_WKCompanionAppBundleIdentifier: build.opennotes.ios
+        CODE_SIGN_ENTITLEMENTS: Extensions/Watch/OpenNotesWatch.entitlements
+        GENERATE_INFOPLIST_FILE: YES
+        SKIP_INSTALL: YES
+  OpenNotesWatchComplication:
+    type: app-extension
+    platform: watchOS
+    sources:
+      - path: Extensions/WatchComplication
+        excludes: ["Info.plist"]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: build.opennotes.ios.watchkitapp.complication
+        INFOPLIST_FILE: Extensions/WatchComplication/Info.plist
+        TARGETED_DEVICE_FAMILY: 4
+        GENERATE_INFOPLIST_FILE: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SKIP_INSTALL: YES
+  OpenNotesTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [OpenNotesTests]
+    dependencies:
+      - target: OpenNotes
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: build.opennotes.ios.tests
+        GENERATE_INFOPLIST_FILE: YES
+  OpenNotesUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [OpenNotesUITests]
+    dependencies:
+      - target: OpenNotes
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: build.opennotes.ios.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: OpenNotes
+schemes:
+  OpenNotesMac:
+    build:
+      targets:
+        OpenNotesMac: all
+    test:
+      gatherCoverageData: false
+      commandLineArguments:
+        "-synthetic-mic": true
+      targets: [OpenNotesMacTests]
+  OpenNotesMacLive:
+    build:
+      targets:
+        OpenNotesMac: all
+    test:
+      gatherCoverageData: false
+      commandLineArguments:
+        "-synthetic-mic": true
+      environmentVariables:
+        OPENNOTES_MAC_LIVE_QA: "1"
+      targets: [OpenNotesMacTests]
+  OpenNotes:
+    build:
+      targets:
+        OpenNotes: all
+    test:
+      gatherCoverageData: false
+      targets: [OpenNotesTests, OpenNotesUITests]
+  OpenNotesLive:
+    build:
+      targets:
+        OpenNotes: all
+    test:
+      targets: [OpenNotesUITests]
+      environmentVariables:
+        OPENNOTES_LIVE_QA: "1"
